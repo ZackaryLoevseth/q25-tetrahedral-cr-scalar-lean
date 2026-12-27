@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Q25.dual_bound",
+    "Q25.residual_positive",
+    "Q25.narrow_coefficients",
+    "Q25.radial_residual",
+    "Q25.narrow_star_scalar",
+    "Q25.residual_test",
+    "Q25.path_gram_determinant",
+    "Q25.path_factor_monotone",
+    "Q25.path_box_exclusion",
+    "Q25.star_chord_exclusion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

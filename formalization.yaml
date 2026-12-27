@@ -1,0 +1,142 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "The sharp tetrahedral Crouzeix–Raviart interpolation constant: an analytic thin-star estimate and exact polynomial certificates — scoped Lean companion",
+    "description": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean.",
+    "authors": [
+      "Zackary Loevseth"
+    ],
+    "responsible_maintainers": [
+      "Zackary Loevseth"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.NA"
+    ],
+    "msc2020": [
+      "65N30"
+    ]
+  },
+  "sources": [
+    {
+      "title": "The sharp tetrahedral Crouzeix–Raviart interpolation constant: an analytic thin-star estimate and exact polynomial certificates",
+      "authors": [
+        "Zackary Loevseth"
+      ],
+      "type": "other",
+      "location": "Companion manuscript, December 2026, private draft; no public paper identifier yet.",
+      "relationship": "formalizes",
+      "note": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean."
+    }
+  ],
+  "status": {
+    "scope": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "GPT (OpenAI)"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Independent research lanes authored and ported Lean source, checked statement scope, and ran pinned Lean compilation and axiom checks."
+      }
+    ],
+    "notes": "Zackary Loevseth designed the orchestration and verification workflow."
+  },
+  "fidelity": {
+    "divergences": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "GPT (OpenAI)"
+    ],
+    "notes": "Independent exact statement fidelity review passed. Pinned Lean direct compiler and target standard axiom audits passed. Official full mechanical run and registration not yet executed."
+  },
+  "alignment": {
+    "statements": [
+      {
+        "source": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean.",
+        "lean": "Q25.dual_bound",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean.",
+        "lean": "Q25.residual_positive",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean.",
+        "lean": "Q25.narrow_coefficients",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean.",
+        "lean": "Q25.radial_residual",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean.",
+        "lean": "Q25.narrow_star_scalar",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean.",
+        "lean": "Q25.residual_test",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean.",
+        "lean": "Q25.path_gram_determinant",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean.",
+        "lean": "Q25.path_factor_monotone",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean.",
+        "lean": "Q25.path_box_exclusion",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Sharp narrow-star scalar closure under actual slicing bounds, residual positivity and path/star Gram and exclusion estimates. Geometric, functional-analytic, moment, cover replay, asymptotic and full tetrahedral theorem remain outside Lean.",
+        "lean": "Q25.star_chord_exclusion",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      }
+    ]
+  },
+  "acknowledgements": "Lean 4 and Mathlib."
+}
